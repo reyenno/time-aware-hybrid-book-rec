@@ -1,0 +1,22 @@
+history,A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+1,Adaptive rule,Hybrid (proposed),0.0467,0.0458,0.0008,0.0002,0.0015,1.7902,8/10,0.880892,0.880892,True
+1,Adaptive rule,ItemKNN,0.0467,0.0453,0.0014,0.0005,0.0023,3.1017,10/10,0.009608,0.019217,True
+1,Adaptive rule,ItemKNN + Ebbinghaus,0.0467,0.04,0.0066,0.0056,0.0077,16.5908,10/10,0.0,0.0,True
+1,Adaptive rule,CF + Ebbinghaus,0.0467,0.0421,0.0046,0.0035,0.0056,10.9809,10/10,0.0,0.0,True
+1,Adaptive rule,SBERT only,0.0467,0.0196,0.0271,0.0257,0.0286,138.5311,10/10,0.0,0.0,True
+1,Adaptive rule,CF + AR,0.0467,0.0442,0.0024,0.0016,0.0032,5.5228,10/10,1e-06,2e-06,True
+1,Adaptive rule,Popular,0.0467,0.0039,0.0428,0.041,0.0446,1097.7804,10/10,0.0,0.0,True
+3,Adaptive rule,Hybrid (proposed),0.0559,0.0559,0.0,0.0,0.0,0.0,0/10,1.0,1.0,False
+3,Adaptive rule,ItemKNN,0.0559,0.0524,0.0035,0.0021,0.0047,6.5892,10/10,0.0,0.0,True
+3,Adaptive rule,ItemKNN + Ebbinghaus,0.0559,0.0471,0.0088,0.0076,0.01,18.7946,10/10,0.0,0.0,True
+3,Adaptive rule,CF + Ebbinghaus,0.0559,0.0508,0.0051,0.0042,0.0061,10.0326,10/10,0.0,0.0,True
+3,Adaptive rule,SBERT only,0.0559,0.0196,0.0363,0.0347,0.0382,185.7748,10/10,0.0,0.0,True
+3,Adaptive rule,CF + AR,0.0559,0.0541,0.0018,0.0012,0.0023,3.2666,10/10,0.0,0.0,True
+3,Adaptive rule,Popular,0.0559,0.0039,0.052,0.0501,0.054,1334.7174,10/10,0.0,0.0,True
+5,Adaptive rule,Hybrid (proposed),0.059,0.059,0.0,0.0,0.0,0.0,0/10,1.0,1.0,False
+5,Adaptive rule,ItemKNN,0.059,0.0519,0.0071,0.0057,0.0084,13.7252,10/10,0.0,0.0,True
+5,Adaptive rule,ItemKNN + Ebbinghaus,0.059,0.0491,0.0099,0.0087,0.0111,20.2156,10/10,0.0,0.0,True
+5,Adaptive rule,CF + Ebbinghaus,0.059,0.0526,0.0064,0.0054,0.0074,12.1963,10/10,0.0,0.0,True
+5,Adaptive rule,SBERT only,0.059,0.0186,0.0404,0.0387,0.0423,217.4151,10/10,0.0,0.0,True
+5,Adaptive rule,CF + AR,0.059,0.057,0.0021,0.0015,0.0027,3.644,10/10,0.0,0.0,True
+5,Adaptive rule,Popular,0.059,0.0039,0.0551,0.0531,0.057,1398.0878,10/10,0.0,0.0,True

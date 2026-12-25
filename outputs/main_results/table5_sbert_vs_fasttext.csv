@@ -1,0 +1,4 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+SBERT only,FastText only,0.0167,0.0094,0.0074,0.0064,0.0084,78.6908,10/10,0.0,0.0,True
+CF + text (SBERT),CF + text (FastText),0.0581,0.0569,0.0012,0.0004,0.0019,2.035,9/10,0.001168,0.002335,True
+Hybrid (SBERT),Hybrid (FastText),0.0637,0.0629,0.0008,0.0002,0.0014,1.2819,8/10,0.001747,0.002335,True

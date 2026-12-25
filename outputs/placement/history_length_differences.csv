@@ -1,0 +1,17 @@
+training ratings,A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),p Wilcoxon,p Holm,significant
+<= 10,Hybrid (proposed),CF + Ebbinghaus,0.0614,0.0535,0.008,0.0062,0.0097,14.9016,0.0,0.0,True
+<= 10,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0614,0.0504,0.011,0.0088,0.013,21.8605,0.0,0.0,True
+<= 10,Hybrid (proposed),iALS + Ebbinghaus,0.0614,0.0521,0.0093,0.0066,0.0119,17.886,0.0,0.0,True
+<= 10,Hybrid (proposed),Hybrid w/o decay,0.0614,0.0482,0.0132,0.011,0.0153,27.3636,0.0,0.0,True
+11-12,Hybrid (proposed),CF + Ebbinghaus,0.0546,0.0485,0.0061,0.0033,0.0089,12.5299,0.000414,0.000414,True
+11-12,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0546,0.0456,0.009,0.0054,0.0125,19.6797,1e-06,3e-06,True
+11-12,Hybrid (proposed),iALS + Ebbinghaus,0.0546,0.047,0.0076,0.0035,0.0121,16.2474,0.000191,0.000382,True
+11-12,Hybrid (proposed),Hybrid w/o decay,0.0546,0.0462,0.0084,0.0045,0.0123,18.2246,0.0,0.0,True
+13-19,Hybrid (proposed),CF + Ebbinghaus,0.0646,0.0553,0.0093,0.0073,0.0114,16.8602,0.0,0.0,True
+13-19,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0646,0.0511,0.0135,0.0108,0.0163,26.5076,0.0,0.0,True
+13-19,Hybrid (proposed),iALS + Ebbinghaus,0.0646,0.0513,0.0133,0.0107,0.0164,25.9923,0.0,0.0,True
+13-19,Hybrid (proposed),Hybrid w/o decay,0.0646,0.0445,0.02,0.0177,0.0226,45.0054,0.0,0.0,True
+> 19,Hybrid (proposed),CF + Ebbinghaus,0.0709,0.0631,0.0079,0.0059,0.0096,12.4611,0.0,0.0,True
+> 19,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0709,0.0518,0.0192,0.0169,0.0214,37.0274,0.0,0.0,True
+> 19,Hybrid (proposed),iALS + Ebbinghaus,0.0709,0.0517,0.0193,0.0166,0.022,37.2764,0.0,0.0,True
+> 19,Hybrid (proposed),Hybrid w/o decay,0.0709,0.0414,0.0296,0.0269,0.0321,71.4731,0.0,0.0,True

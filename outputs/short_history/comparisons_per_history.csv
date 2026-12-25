@@ -1,0 +1,29 @@
+history,A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+all,Hybrid (proposed),Popular,0.0637,0.0042,0.0595,0.0574,0.0617,1419.2175,10/10,0.0,0.0,True
+all,Hybrid (proposed),ItemKNN,0.0637,0.0446,0.0192,0.0175,0.0207,42.9901,10/10,0.0,0.0,True
+all,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0637,0.0503,0.0134,0.012,0.0146,26.6048,10/10,0.0,0.0,True
+all,Hybrid (proposed),CF + Ebbinghaus,0.0637,0.0557,0.008,0.0071,0.0091,14.4495,10/10,0.0,0.0,True
+all,Hybrid (proposed),SBERT only,0.0637,0.0167,0.047,0.0451,0.049,280.8772,10/10,0.0,0.0,True
+all,Hybrid (proposed),CF + AR,0.0637,0.0619,0.0018,0.0012,0.0024,2.905,10/10,0.0,0.0,True
+all,Hybrid (proposed),Hybrid w/o decay,0.0637,0.0454,0.0183,0.0169,0.0197,40.3428,10/10,0.0,0.0,True
+5,Hybrid (proposed),Popular,0.059,0.0039,0.0551,0.0531,0.057,1398.0878,10/10,0.0,0.0,True
+5,Hybrid (proposed),ItemKNN,0.059,0.0519,0.0071,0.0057,0.0084,13.7252,10/10,0.0,0.0,True
+5,Hybrid (proposed),ItemKNN + Ebbinghaus,0.059,0.0491,0.0099,0.0087,0.0111,20.2156,10/10,0.0,0.0,True
+5,Hybrid (proposed),CF + Ebbinghaus,0.059,0.0526,0.0064,0.0054,0.0074,12.1963,10/10,0.0,0.0,True
+5,Hybrid (proposed),SBERT only,0.059,0.0186,0.0404,0.0387,0.0423,217.4151,10/10,0.0,0.0,True
+5,Hybrid (proposed),CF + AR,0.059,0.057,0.0021,0.0015,0.0027,3.644,10/10,0.0,0.0,True
+5,Hybrid (proposed),Hybrid w/o decay,0.059,0.0531,0.0059,0.005,0.0069,11.0941,10/10,0.0,0.0,True
+3,Hybrid (proposed),Popular,0.0559,0.0039,0.052,0.0501,0.054,1334.7174,10/10,0.0,0.0,True
+3,Hybrid (proposed),ItemKNN,0.0559,0.0524,0.0035,0.0021,0.0047,6.5892,10/10,0.0,0.0,True
+3,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0559,0.0471,0.0088,0.0076,0.01,18.7946,10/10,0.0,0.0,True
+3,Hybrid (proposed),CF + Ebbinghaus,0.0559,0.0508,0.0051,0.0042,0.0061,10.0326,10/10,0.0,0.0,True
+3,Hybrid (proposed),SBERT only,0.0559,0.0196,0.0363,0.0347,0.0382,185.7748,10/10,0.0,0.0,True
+3,Hybrid (proposed),CF + AR,0.0559,0.0541,0.0018,0.0012,0.0023,3.2666,10/10,0.0,0.0,True
+3,Hybrid (proposed),Hybrid w/o decay,0.0559,0.0532,0.0027,0.0019,0.0035,5.097,10/10,0.0,0.0,True
+1,Hybrid (proposed),Popular,0.0458,0.0039,0.042,0.0401,0.0438,1076.7146,10/10,0.0,0.0,True
+1,Hybrid (proposed),ItemKNN,0.0458,0.0453,0.0006,-0.0003,0.0015,1.2885,6/10,0.090069,0.180138,False
+1,Hybrid (proposed),ItemKNN + Ebbinghaus,0.0458,0.04,0.0058,0.0049,0.0067,14.5403,10/10,0.0,0.0,True
+1,Hybrid (proposed),CF + Ebbinghaus,0.0458,0.0421,0.0038,0.003,0.0047,9.029,10/10,0.0,0.0,True
+1,Hybrid (proposed),SBERT only,0.0458,0.0196,0.0263,0.0249,0.0278,134.336,10/10,0.0,0.0,True
+1,Hybrid (proposed),CF + AR,0.0458,0.0442,0.0016,0.001,0.0022,3.667,9/10,0.0,0.0,True
+1,Hybrid (proposed),Hybrid w/o decay,0.0458,0.0467,-0.0008,-0.0015,-0.0002,-1.7587,2/10,0.880892,0.880892,True

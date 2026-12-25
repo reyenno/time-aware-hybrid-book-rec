@@ -1,0 +1,4 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+Hybrid SBERT,Hybrid FastText,0.0637,0.0629,0.0008,0.0002,0.0014,1.2819,8/10,0.001747,0.003494,True
+Hybrid SBERT,"Hybrid SBERT, profile not decayed",0.0637,0.0627,0.001,0.0006,0.0014,1.567,10/10,0.0,0.0,True
+Hybrid FastText,"Hybrid SBERT, profile not decayed",0.0629,0.0627,0.0002,-0.0005,0.0008,0.2815,4/10,0.618252,0.618252,False

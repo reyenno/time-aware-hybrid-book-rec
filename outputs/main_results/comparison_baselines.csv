@@ -1,0 +1,8 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+Hybrid (SBERT),ItemKNN,0.0637,0.0446,0.0192,0.0175,0.0207,42.9901,10/10,0.0,0.0,True
+Hybrid (SBERT),ItemKNN + Ebbinghaus,0.0637,0.0503,0.0134,0.012,0.0146,26.6048,10/10,0.0,0.0,True
+Hybrid (SBERT),iALS,0.0637,0.033,0.0307,0.0288,0.0324,92.8254,10/10,0.0,0.0,True
+Hybrid (SBERT),iALS + Ebbinghaus,0.0637,0.0512,0.0125,0.011,0.014,24.4988,10/10,0.0,0.0,True
+Hybrid (SBERT),BPR-MF,0.0637,0.0116,0.0521,0.0501,0.0543,447.9895,10/10,0.0,0.0,True
+CF + Ebbinghaus,ItemKNN + Ebbinghaus,0.0557,0.0503,0.0053,0.004,0.0066,10.6207,10/10,0.0,0.0,True
+CF + Ebbinghaus,iALS + Ebbinghaus,0.0557,0.0512,0.0045,0.0032,0.0059,8.7805,10/10,0.0,0.0,True

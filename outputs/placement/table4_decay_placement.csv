@@ -1,0 +1,8 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+"CF, AR, SBERT (proposed)","CF, AR (as in Yang)",0.0637,0.0627,0.001,0.0006,0.0014,1.567,10/10,0.0,0.0,True
+"CF, AR, SBERT (proposed)","CF, SBERT",0.0637,0.0573,0.0064,0.0058,0.0071,11.2159,10/10,0.0,0.0,True
+"CF, AR, SBERT (proposed)","AR, SBERT",0.0637,0.0573,0.0064,0.0055,0.0073,11.1395,10/10,0.0,0.0,True
+"CF, AR, SBERT (proposed)",CF only (as in Mahesh),0.0637,0.0547,0.009,0.0082,0.0098,16.4456,10/10,0.0,0.0,True
+"CF, AR, SBERT (proposed)",AR only,0.0637,0.0549,0.0088,0.0078,0.0098,16.1286,10/10,0.0,0.0,True
+"CF, AR, SBERT (proposed)",SBERT only (as in Yan),0.0637,0.0475,0.0162,0.015,0.0175,34.1631,10/10,0.0,0.0,True
+"CF, AR, SBERT (proposed)",None,0.0637,0.0454,0.0183,0.0169,0.0197,40.3428,10/10,0.0,0.0,True

@@ -1,0 +1,4 @@
+dataset,NDCG@10,vs CF + AR (%),vs ItemKNN (%),decay on CF (%)
+Books,0.0637,2.905,42.9901,41.1087
+kindle_store,0.0697,1.8179,54.875,67.6957
+cds_and_vinyl,0.0485,2.6553,22.5432,4.7555

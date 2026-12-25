@@ -1,0 +1,5 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+CF + text (SBERT),CF + Ebbinghaus,0.0581,0.0557,0.0024,0.0016,0.0032,4.3088,10/10,0.0,0.0,True
+Hybrid (SBERT),CF + text (SBERT),0.0637,0.0581,0.0056,0.0047,0.0065,9.7218,10/10,0.0,0.0,True
+Hybrid (SBERT),CF + Ebbinghaus,0.0637,0.0557,0.008,0.0071,0.0091,14.4495,10/10,0.0,0.0,True
+Hybrid (SBERT),Popular,0.0637,0.0042,0.0595,0.0574,0.0617,1419.2175,10/10,0.0,0.0,True

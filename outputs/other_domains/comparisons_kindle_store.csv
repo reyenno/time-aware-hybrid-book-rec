@@ -1,0 +1,12 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+Hybrid (proposed),Popular,0.0697,0.0027,0.067,0.0648,0.0693,2472.2996,10/10,0.0,0.0,True
+Hybrid (proposed),ItemKNN,0.0697,0.045,0.0247,0.0231,0.0263,54.875,10/10,0.0,0.0,True
+Hybrid (proposed),ItemKNN + Ebbinghaus,0.0697,0.0544,0.0154,0.0142,0.0167,28.245,10/10,0.0,0.0,True
+Hybrid (proposed),CF w/o Ebbinghaus,0.0697,0.0351,0.0346,0.0329,0.0362,98.4366,10/10,0.0,0.0,True
+Hybrid (proposed),CF + Ebbinghaus,0.0697,0.0589,0.0108,0.0097,0.0118,18.3314,10/10,0.0,0.0,True
+Hybrid (proposed),AR only,0.0697,0.0681,0.0016,0.0008,0.0026,2.3874,9/10,0.026541,0.026541,True
+Hybrid (proposed),SBERT only,0.0697,0.0131,0.0566,0.0546,0.0587,430.5655,10/10,0.0,0.0,True
+Hybrid (proposed),CF + AR,0.0697,0.0685,0.0012,0.0006,0.0018,1.8179,9/10,2.7e-05,5.5e-05,True
+Hybrid (proposed),CF + SBERT,0.0697,0.0607,0.0091,0.0081,0.01,14.9436,10/10,0.0,0.0,True
+Hybrid (proposed),Hybrid w/o decay,0.0697,0.0422,0.0275,0.0261,0.0289,65.1842,10/10,0.0,0.0,True
+CF + Ebbinghaus,CF w/o Ebbinghaus,0.0589,0.0351,0.0238,0.0222,0.0253,67.6957,10/10,0.0,0.0,True

@@ -1,0 +1,11 @@
+# Diuji dengan Python 3.11 (eksperimen awal) dan Python 3.13 (jalan ulang eksperimen).
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+pyarrow>=16
+scikit-learn>=1.5
+implicit==0.7.3          # baseline ItemKNN, iALS, BPR-MF (hasil paper memakai versi 0.7.3)
+sentence-transformers>=3.0
+torch>=2.2
+orjson>=3.9              # opsional, mempercepat membaca data mentah
+jupyter>=1.0             # untuk membuka dan menjalankan notebook

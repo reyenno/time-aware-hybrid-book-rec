@@ -1,0 +1,2 @@
+buckets,training matrix from after test start (%),"relevant books never rated by other users, original (%)","relevant books never rated by other users before cut-off, leakage-free (%)"
+50,29.7,1.3,49.9

@@ -1,0 +1,52 @@
+part,setting,NDCG@10,minus main setting,CI95 low,CI95 high,significant
+K neighbours (CF only),20,0.0397,-0.0143,-0.0161,-0.0124,True
+K neighbours (hybrid),20,0.0567,-0.0042,-0.0054,-0.0029,True
+K neighbours (CF only),50,0.0477,-0.0062,-0.0075,-0.0049,True
+K neighbours (hybrid),50,0.0597,-0.0012,-0.0021,-0.0003,True
+K neighbours (CF only),100,0.0522,-0.0017,-0.0026,-0.0008,True
+K neighbours (hybrid),100,0.0605,-0.0004,-0.001,0.0002,False
+K neighbours (CF only),200,0.054,0.0,0.0,0.0,False
+K neighbours (hybrid),200,0.0609,0.0,0.0,0.0,False
+K neighbours (CF only),400,0.0538,-0.0002,-0.0008,0.0004,False
+K neighbours (hybrid),400,0.0608,-0.0002,-0.0006,0.0003,False
+K neighbours (CF only),800,0.0541,0.0001,-0.0007,0.0009,False
+K neighbours (hybrid),800,0.0607,-0.0003,-0.0008,0.0003,False
+"fusion weights (w_AR, w_SBERT)","(0, 0)",0.054,-0.007,-0.0086,-0.0054,True
+"fusion weights (w_AR, w_SBERT)","(0, 0.25)",0.0555,-0.0054,-0.0068,-0.0039,True
+"fusion weights (w_AR, w_SBERT)","(0, 0.5)",0.0562,-0.0047,-0.0061,-0.0033,True
+"fusion weights (w_AR, w_SBERT)","(0, 1)",0.0564,-0.0045,-0.0059,-0.0032,True
+"fusion weights (w_AR, w_SBERT)","(0, 2)",0.0545,-0.0065,-0.008,-0.005,True
+"fusion weights (w_AR, w_SBERT)","(0, 4)",0.0494,-0.0115,-0.0134,-0.0097,True
+"fusion weights (w_AR, w_SBERT)","(0.25, 0)",0.056,-0.005,-0.0063,-0.0036,True
+"fusion weights (w_AR, w_SBERT)","(0.25, 0.25)",0.0577,-0.0032,-0.0044,-0.002,True
+"fusion weights (w_AR, w_SBERT)","(0.25, 0.5)",0.0587,-0.0023,-0.0034,-0.0011,True
+"fusion weights (w_AR, w_SBERT)","(0.25, 1)",0.0584,-0.0025,-0.0035,-0.0014,True
+"fusion weights (w_AR, w_SBERT)","(0.25, 2)",0.0569,-0.004,-0.0053,-0.0028,True
+"fusion weights (w_AR, w_SBERT)","(0.25, 4)",0.0515,-0.0095,-0.0111,-0.0078,True
+"fusion weights (w_AR, w_SBERT)","(0.5, 0)",0.0575,-0.0034,-0.0045,-0.0024,True
+"fusion weights (w_AR, w_SBERT)","(0.5, 0.25)",0.059,-0.002,-0.0029,-0.001,True
+"fusion weights (w_AR, w_SBERT)","(0.5, 0.5)",0.0597,-0.0012,-0.002,-0.0003,True
+"fusion weights (w_AR, w_SBERT)","(0.5, 1)",0.0603,-0.0006,-0.0014,0.0001,False
+"fusion weights (w_AR, w_SBERT)","(0.5, 2)",0.0582,-0.0027,-0.0037,-0.0017,True
+"fusion weights (w_AR, w_SBERT)","(0.5, 4)",0.0532,-0.0078,-0.0093,-0.0063,True
+"fusion weights (w_AR, w_SBERT)","(1, 0)",0.0589,-0.0021,-0.003,-0.0012,True
+"fusion weights (w_AR, w_SBERT)","(1, 0.25)",0.0594,-0.0015,-0.0023,-0.0008,True
+"fusion weights (w_AR, w_SBERT)","(1, 0.5)",0.06,-0.0009,-0.0015,-0.0004,True
+"fusion weights (w_AR, w_SBERT)","(1, 1)",0.0609,0.0,0.0,0.0,False
+"fusion weights (w_AR, w_SBERT)","(1, 2)",0.0599,-0.0011,-0.0018,-0.0003,True
+"fusion weights (w_AR, w_SBERT)","(1, 4)",0.0559,-0.005,-0.0063,-0.0037,True
+"fusion weights (w_AR, w_SBERT)","(2, 0)",0.0585,-0.0025,-0.0035,-0.0014,True
+"fusion weights (w_AR, w_SBERT)","(2, 0.25)",0.0592,-0.0018,-0.0027,-0.0008,True
+"fusion weights (w_AR, w_SBERT)","(2, 0.5)",0.0596,-0.0014,-0.0022,-0.0005,True
+"fusion weights (w_AR, w_SBERT)","(2, 1)",0.0599,-0.0011,-0.0019,-0.0002,True
+"fusion weights (w_AR, w_SBERT)","(2, 2)",0.0599,-0.0011,-0.0018,-0.0003,True
+"fusion weights (w_AR, w_SBERT)","(2, 4)",0.0583,-0.0026,-0.0037,-0.0016,True
+pool: top-N from CF and AR,10,0.0609,-0.0001,-0.0008,0.0007,False
+pool: top-N from CF and AR,20,0.0608,-0.0002,-0.0007,0.0004,False
+pool: top-N from CF and AR,50,0.0609,0.0,0.0,0.0,False
+pool: top-N from CF and AR,100,0.0612,0.0003,-0.0001,0.0007,False
+pool: top-N from CF and AR,200,0.061,0.0,-0.0005,0.0005,False
+pool 50 + 50 plus N SBERT candidates,10,0.0603,-0.0007,-0.001,-0.0003,True
+pool 50 + 50 plus N SBERT candidates,20,0.0603,-0.0007,-0.001,-0.0003,True
+pool 50 + 50 plus N SBERT candidates,50,0.0603,-0.0007,-0.001,-0.0003,True
+pool 50 + 50 plus N SBERT candidates,100,0.0603,-0.0007,-0.001,-0.0003,True

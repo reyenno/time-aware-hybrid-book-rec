@@ -1,0 +1,5 @@
+training ratings of the book,relevant books,in CF + AR pool (%),in SBERT top-50 (%)
+<20,17253,9.5,3.8
+20-49,9473,17.9,3.2
+50-99,5002,22.0,3.6
+>=100,7509,31.0,2.7

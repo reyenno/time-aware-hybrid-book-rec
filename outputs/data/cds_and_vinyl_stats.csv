@@ -1,0 +1,2 @@
+ratings,users,books,sparsity (%),ratings per user,ratings of 4 or higher (%),first year,last year,training ratings,test ratings
+290479,13025,11266,99.802,22.302,84.524,1998,2023,235802,54677

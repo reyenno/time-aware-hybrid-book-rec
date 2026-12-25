@@ -1,0 +1,4 @@
+A,B,NDCG A,NDCG B,A - B,CI95 low,CI95 high,A better (%),folds won by A,p Wilcoxon,p Holm,significant
+CF + Ebbinghaus,CF w/o Ebbinghaus,0.0557,0.0394,0.0162,0.0149,0.0178,41.1087,10/10,0.0,0.0,True
+CF + AR,CF + Ebbinghaus,0.0619,0.0557,0.0062,0.0053,0.0072,11.2186,10/10,0.0,0.0,True
+Hybrid (SBERT),CF + AR,0.0637,0.0619,0.0018,0.0012,0.0024,2.905,10/10,0.0,0.0,True

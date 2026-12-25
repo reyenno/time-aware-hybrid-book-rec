@@ -1,0 +1,50 @@
+setting,value,NDCG@10,minus reference,CI95 low,CI95 high,significant
+CF only,90,0.0473,-0.0067,-0.0084,-0.005,True
+AR only,90,0.0576,0.0009,-0.0005,0.0023,False
+SBERT only,90,0.0181,0.0028,0.0017,0.0039,True
+CF only,180,0.0521,-0.0018,-0.003,-0.0006,True
+AR only,180,0.0589,0.0022,0.0013,0.0031,True
+SBERT only,180,0.0168,0.0016,0.0009,0.0023,True
+CF only,365,0.054,0.0,0.0,0.0,False
+AR only,365,0.0567,0.0,0.0,0.0,False
+SBERT only,365,0.0152,0.0,0.0,0.0,False
+CF only,730,0.0521,-0.0019,-0.003,-0.0008,True
+AR only,730,0.0528,-0.0039,-0.0047,-0.0031,True
+SBERT only,730,0.0129,-0.0024,-0.003,-0.0017,True
+CF only,1460,0.0476,-0.0063,-0.0078,-0.0048,True
+AR only,1460,0.0485,-0.0082,-0.0094,-0.007,True
+SBERT only,1460,0.0113,-0.0039,-0.0047,-0.003,True
+CF only,2920,0.0447,-0.0093,-0.0111,-0.0077,True
+AR only,2920,0.0453,-0.0114,-0.0128,-0.0101,True
+SBERT only,2920,0.0101,-0.0051,-0.0061,-0.0041,True
+CF only,no decay,0.0391,-0.0148,-0.0169,-0.013,True
+AR only,no decay,0.0411,-0.0156,-0.0172,-0.0141,True
+SBERT only,no decay,0.0093,-0.0059,-0.0071,-0.0048,True
+"Hybrid, same beta in all three",90,0.0617,0.0007,-0.0008,0.0024,False
+"Hybrid, only CF beta changed",90,0.0615,0.0005,-0.0006,0.0017,False
+"Hybrid, only AR beta changed",90,0.0624,0.0014,0.0004,0.0024,True
+"Hybrid, only SBERT beta changed",90,0.0617,0.0007,0.0001,0.0013,True
+"Hybrid, same beta in all three",180,0.0633,0.0024,0.0014,0.0035,True
+"Hybrid, only CF beta changed",180,0.0619,0.0009,0.0002,0.0017,True
+"Hybrid, only AR beta changed",180,0.0622,0.0013,0.0006,0.0019,True
+"Hybrid, only SBERT beta changed",180,0.0615,0.0005,0.0001,0.0009,True
+"Hybrid, same beta in all three",365,0.0609,0.0,0.0,0.0,False
+"Hybrid, only CF beta changed",365,0.0609,0.0,0.0,0.0,False
+"Hybrid, only AR beta changed",365,0.0609,0.0,0.0,0.0,False
+"Hybrid, only SBERT beta changed",365,0.0609,0.0,0.0,0.0,False
+"Hybrid, same beta in all three",730,0.0564,-0.0046,-0.0055,-0.0036,True
+"Hybrid, only CF beta changed",730,0.059,-0.0019,-0.0026,-0.0011,True
+"Hybrid, only AR beta changed",730,0.0588,-0.0022,-0.0027,-0.0016,True
+"Hybrid, only SBERT beta changed",730,0.0604,-0.0005,-0.0009,-0.0002,True
+"Hybrid, same beta in all three",1460,0.0522,-0.0087,-0.0102,-0.0074,True
+"Hybrid, only CF beta changed",1460,0.057,-0.0039,-0.0049,-0.0029,True
+"Hybrid, only AR beta changed",1460,0.0572,-0.0038,-0.0046,-0.003,True
+"Hybrid, only SBERT beta changed",1460,0.0602,-0.0007,-0.0012,-0.0003,True
+"Hybrid, same beta in all three",2920,0.0489,-0.012,-0.0136,-0.0106,True
+"Hybrid, only CF beta changed",2920,0.0561,-0.0048,-0.006,-0.0036,True
+"Hybrid, only AR beta changed",2920,0.0559,-0.005,-0.006,-0.0041,True
+"Hybrid, only SBERT beta changed",2920,0.06,-0.0009,-0.0014,-0.0004,True
+"Hybrid, same beta in all three",no decay,0.0438,-0.0171,-0.0191,-0.0154,True
+"Hybrid, only CF beta changed",no decay,0.0544,-0.0065,-0.0078,-0.0054,True
+"Hybrid, only AR beta changed",no decay,0.0545,-0.0065,-0.0075,-0.0055,True
+"Hybrid, only SBERT beta changed",no decay,0.0597,-0.0012,-0.0017,-0.0007,True

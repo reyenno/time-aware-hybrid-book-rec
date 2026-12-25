@@ -1,0 +1,9 @@
+model,all,5,3,1
+Popular,100.0,94.0,92.9,92.9
+ItemKNN,100.0,116.5,117.7,101.6
+ItemKNN + Ebbinghaus,100.0,97.6,93.5,79.6
+CF + Ebbinghaus,100.0,94.5,91.3,75.6
+SBERT only,100.0,111.2,117.0,117.0
+CF + AR,100.0,92.0,87.4,71.4
+Hybrid w/o decay,100.0,117.1,117.2,102.8
+Hybrid (proposed),100.0,92.7,87.8,72.0
